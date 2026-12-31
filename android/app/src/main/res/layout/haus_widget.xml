@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/haus_widget_grund"
+    android:orientation="vertical"
+    android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/stand" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Haus" android:maxLines="1" android:textColor="#FFC24B" android:textSize="13sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/neu" android:layout_width="40dp" android:layout_height="28dp" android:gravity="center" android:text="↻" android:contentDescription="Neu laden" android:textColor="#FFC24B" android:textSize="20sp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PV" android:textColor="#A9B9D6" android:textSize="12sp"/>
+            <TextView android:id="@+id/pv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–" android:maxLines="1" android:textColor="#FFC24B" android:textSize="18sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="E3DC" android:textColor="#A9B9D6" android:textSize="12sp"/>
+            <TextView android:id="@+id/e3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–" android:maxLines="1" android:textColor="#F1F5FC" android:textSize="18sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Victron" android:textColor="#A9B9D6" android:textSize="12sp"/>
+            <TextView android:id="@+id/vic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–" android:maxLines="1" android:textColor="#F1F5FC" android:textSize="18sp" android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Netz" android:textColor="#A9B9D6" android:textSize="12sp"/>
+            <TextView android:id="@+id/netz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–" android:maxLines="1" android:textColor="#F1F5FC" android:textSize="18sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Haus" android:textColor="#A9B9D6" android:textSize="12sp"/>
+            <TextView android:id="@+id/haus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–" android:maxLines="1" android:textColor="#F1F5FC" android:textSize="18sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+    </LinearLayout>
+</LinearLayout>

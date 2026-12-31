@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:modbus_client/modbus_client.dart';
 import 'package:modbus_client_tcp/modbus_client_tcp.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -15,7 +16,7 @@ class ModbusSmartHomeApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Modbus TCP Smart Home',
+      title: 'Hausapp_V2',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
@@ -191,7 +192,14 @@ class _MainScreenState extends State<MainScreen>
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Modbus TCP App'),
+        title: const Text('Hausapp_V2'),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.widgets),
+            tooltip: 'Widget-Zugang',
+            onPressed: () => const MethodChannel('hausapp/widget').invokeMethod('zugang'),
+          ),
+        ],
         backgroundColor: const Color(0xFF0288D1),
         foregroundColor: Colors.white,
         bottom: TabBar(
