@@ -27,7 +27,16 @@ jobs:
         run: flutter pub get
 
       - name: Build APK
-        run: flutter build apk --release --no-tree-shake-icons
+        run: |
+          set -o pipefail
+          flutter build apk --release --no-tree-shake-icons 2>&1 | tee build.log
+
+      - name: Fehler anzeigen
+        if: failure()
+        run: |
+          msg=$(grep -E -A3 '^e:|error:|Error:|ERROR|What went wrong' build.log | head -40)
+          msg="${msg//'%'/'%25'}"
+          echo "::error::${msg//$'\n'/'%0A'}"
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
